@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 04:19 ET",
+ "updated": "2026-12-03 08:42 ET",
  "season": 2026,
  "week": 13,
  "through_week": 12,
@@ -56,11 +56,11 @@
    "home": "LA",
    "away_qb": "Patrick Mahomes",
    "home_qb": "Matthew Stafford",
-   "market_home_margin": -2.5,
+   "market_home_margin": -1.5,
    "market_total": 42.5,
    "model_base": 4.5,
    "model_home_margin": 4.5,
-   "edge": 7.0,
+   "edge": 6.0,
    "adjustments": [],
    "matchup": {
     "home_pass_vs_def": 0.058,
@@ -89,11 +89,11 @@
    "home": "ATL",
    "away_qb": "Jared Goff",
    "home_qb": "Michael Penix Jr.",
-   "market_home_margin": -5.5,
+   "market_home_margin": -4.5,
    "market_total": 54.5,
    "model_base": -2.3,
    "model_home_margin": -2.3,
-   "edge": 3.2,
+   "edge": 2.2,
    "adjustments": [],
    "matchup": {
     "home_pass_vs_def": -0.077,
@@ -122,11 +122,11 @@
    "home": "CHI",
    "away_qb": "Trevor Lawrence",
    "home_qb": "Caleb Williams",
-   "market_home_margin": 3.5,
-   "market_total": 46.5,
+   "market_home_margin": 3.0,
+   "market_total": 45.5,
    "model_base": 1.2,
    "model_home_margin": 1.2,
-   "edge": -2.3,
+   "edge": -1.8,
    "adjustments": [],
    "matchup": {
     "home_pass_vs_def": 0.002,
@@ -145,7 +145,7 @@
     "home": 10
    },
    "model_total": 45.4,
-   "total_edge": -1.1
+   "total_edge": -0.1
   },
   {
    "game_id": "2026_13_CIN_CLE",
@@ -196,11 +196,11 @@
    "home": "NO",
    "away_qb": "Jordan Love",
    "home_qb": "Spencer Rattler",
-   "market_home_margin": -6.5,
+   "market_home_margin": -5.5,
    "market_total": 43.5,
    "model_base": -3.1,
    "model_home_margin": -6.4,
-   "edge": 0.1,
+   "edge": -0.9,
    "adjustments": [
     {
      "team": "NO",
@@ -238,7 +238,7 @@
    "away_qb": "Brock Purdy",
    "home_qb": "J.J. McCarthy",
    "market_home_margin": -6.5,
-   "market_total": 45.5,
+   "market_total": 46.5,
    "model_base": -5.7,
    "model_home_margin": -7.1,
    "edge": -0.6,
@@ -268,7 +268,7 @@
     "home": 7
    },
    "model_total": 48.2,
-   "total_edge": 2.7
+   "total_edge": 1.7
   },
   {
    "game_id": "2026_13_LAC_TB",
@@ -278,11 +278,11 @@
    "home": "TB",
    "away_qb": "DJ Uiagalelei",
    "home_qb": "Baker Mayfield",
-   "market_home_margin": 7.0,
+   "market_home_margin": 6.5,
    "market_total": 40.5,
    "model_base": 8.3,
    "model_home_margin": 8.3,
-   "edge": 1.3,
+   "edge": 1.8,
    "adjustments": [],
    "matchup": {
     "home_pass_vs_def": -0.056,
@@ -311,11 +311,11 @@
    "home": "TEN",
    "away_qb": "Jayden Daniels",
    "home_qb": "Cam Ward",
-   "market_home_margin": -4.5,
-   "market_total": 45.5,
+   "market_home_margin": -3.5,
+   "market_total": 44.5,
    "model_base": -3.7,
    "model_home_margin": -3.7,
-   "edge": 0.8,
+   "edge": -0.2,
    "adjustments": [],
    "matchup": {
     "home_pass_vs_def": -0.047,
@@ -334,7 +334,7 @@
     "home": 7
    },
    "model_total": 46.9,
-   "total_edge": 1.4
+   "total_edge": 2.4
   },
   {
    "game_id": "2026_13_PHI_ARI",
@@ -418,11 +418,11 @@
    "home": "MIN",
    "away_qb": "Bryce Young",
    "home_qb": "Kirk Cousins",
-   "market_home_margin": 6.5,
-   "market_total": 43.5,
+   "market_home_margin": 7.0,
+   "market_total": 44.5,
    "model_base": 3.9,
    "model_home_margin": 3.9,
-   "edge": -2.6,
+   "edge": -3.1,
    "adjustments": [],
    "matchup": {
     "home_pass_vs_def": -0.03,
@@ -441,7 +441,7 @@
     "home": 7
    },
    "model_total": 46.2,
-   "total_edge": 2.7
+   "total_edge": 1.7
   },
   {
    "game_id": "2026_13_BUF_NE",
@@ -485,7 +485,7 @@
    "away_qb": "C.J. Stroud",
    "home_qb": "Mason Rudolph",
    "market_home_margin": -2.5,
-   "market_total": 39.5,
+   "market_total": 38.5,
    "model_base": 2.0,
    "model_home_margin": 2.0,
    "edge": 4.5,
@@ -507,7 +507,7 @@
     "home": 9
    },
    "model_total": 43.3,
-   "total_edge": 3.8
+   "total_edge": 4.8
   },
   {
    "game_id": "2026_13_DAL_SEA",
