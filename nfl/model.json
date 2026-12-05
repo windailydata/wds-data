@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 14:51 ET",
+ "updated": "2026-12-05 14:27 ET",
  "season": 2026,
  "week": 13,
  "through_week": 13,
@@ -90,7 +90,7 @@
    "away_qb": "Trevor Lawrence",
    "home_qb": "Caleb Williams",
    "market_home_margin": 3.0,
-   "market_total": 44.5,
+   "market_total": 43.5,
    "model_base": 1.2,
    "model_home_margin": 1.2,
    "edge": -1.8,
@@ -112,7 +112,7 @@
     "home": 10
    },
    "model_total": 45.4,
-   "total_edge": 0.9
+   "total_edge": 1.9
   },
   {
    "game_id": "2026_13_CIN_CLE",
@@ -123,7 +123,7 @@
    "away_qb": "Joe Burrow",
    "home_qb": "Shedeur Sanders",
    "market_home_margin": -7.0,
-   "market_total": 41.5,
+   "market_total": 40.5,
    "model_base": -4.6,
    "model_home_margin": -8.1,
    "edge": -1.1,
@@ -153,7 +153,7 @@
     "home": 7
    },
    "model_total": 45.9,
-   "total_edge": 4.4
+   "total_edge": 5.4
   },
   {
    "game_id": "2026_13_GB_NO",
@@ -204,11 +204,11 @@
    "home": "NYG",
    "away_qb": "Brock Purdy",
    "home_qb": "J.J. McCarthy",
-   "market_home_margin": -7.0,
+   "market_home_margin": -6.5,
    "market_total": 46.5,
    "model_base": -5.7,
    "model_home_margin": -7.1,
-   "edge": -0.1,
+   "edge": -0.6,
    "adjustments": [
     {
      "team": "SF",
@@ -243,14 +243,22 @@
    "kickoff": "2026-12-06 13:00",
    "away": "LAC",
    "home": "TB",
-   "away_qb": "DJ Uiagalelei",
+   "away_qb": "Justin Herbert",
    "home_qb": "Baker Mayfield",
    "market_home_margin": 6.0,
    "market_total": 41.5,
    "model_base": 8.3,
-   "model_home_margin": 8.3,
-   "edge": 2.3,
-   "adjustments": [],
+   "model_home_margin": 5.1,
+   "edge": -0.9,
+   "adjustments": [
+    {
+     "team": "LAC",
+     "last_starter": "D.Uiagalelei",
+     "starting": "Justin Herbert",
+     "points": 3.2,
+     "basis": "QB change: 802 career dropbacks in data vs 18"
+    }
+   ],
    "matchup": {
     "home_pass_vs_def": -0.057,
     "home_rush_vs_def": 0.114,
@@ -279,7 +287,7 @@
    "away_qb": "Jayden Daniels",
    "home_qb": "Cam Ward",
    "market_home_margin": -3.5,
-   "market_total": 43.5,
+   "market_total": 42.5,
    "model_base": -3.4,
    "model_home_margin": -3.4,
    "edge": 0.1,
@@ -301,7 +309,7 @@
     "home": 7
    },
    "model_total": 46.9,
-   "total_edge": 3.4
+   "total_edge": 4.4
   },
   {
    "game_id": "2026_13_PHI_ARI",
@@ -311,11 +319,11 @@
    "home": "ARI",
    "away_qb": "Joe Milton III",
    "home_qb": "Kedon Slovis",
-   "market_home_margin": -4.5,
+   "market_home_margin": -3.5,
    "market_total": 37.5,
    "model_base": -0.7,
    "model_home_margin": 0.1,
-   "edge": 4.6,
+   "edge": 3.6,
    "adjustments": [
     {
      "team": "ARI",
@@ -451,11 +459,11 @@
    "home": "PIT",
    "away_qb": "C.J. Stroud",
    "home_qb": "Mason Rudolph",
-   "market_home_margin": -2.5,
-   "market_total": 37.5,
+   "market_home_margin": -1.5,
+   "market_total": 36.5,
    "model_base": 2.0,
    "model_home_margin": 2.0,
-   "edge": 4.5,
+   "edge": 3.5,
    "adjustments": [],
    "matchup": {
     "home_pass_vs_def": -0.102,
@@ -474,7 +482,7 @@
     "home": 9
    },
    "model_total": 43.3,
-   "total_edge": 5.8
+   "total_edge": 6.8
   },
   {
    "game_id": "2026_13_DAL_SEA",
@@ -484,11 +492,11 @@
    "home": "SEA",
    "away_qb": "Dak Prescott",
    "home_qb": "Sam Darnold",
-   "market_home_margin": 6.5,
+   "market_home_margin": 7.0,
    "market_total": 51.5,
    "model_base": 8.9,
    "model_home_margin": 8.9,
-   "edge": 2.4,
+   "edge": 1.9,
    "adjustments": [],
    "matchup": {
     "home_pass_vs_def": 0.221,
@@ -565,12 +573,12 @@
    "power_trench": 0.429,
    "off_tr_pressure": 0.16,
    "off_tr_ol_sack": 0.052,
-   "off_tr_win4": 0.105,
+   "off_tr_win4": 0.148,
    "off_tr_aly": 3.318,
    "off_tr_stuff": 0.14,
    "off_tr_power": 0.749,
    "def_tr_pressure": 0.096,
-   "def_tr_win4": 0.129,
+   "def_tr_win4": 0.1,
    "def_tr_aly": 2.38,
    "def_tr_stuff": 0.253,
    "def_tr_power": 0.766,
@@ -657,12 +665,12 @@
    "power_trench": 0.199,
    "off_tr_pressure": 0.141,
    "off_tr_ol_sack": 0.022,
-   "off_tr_win4": 0.172,
+   "off_tr_win4": 0.135,
    "off_tr_aly": 2.979,
    "off_tr_stuff": 0.201,
    "off_tr_power": 0.726,
    "def_tr_pressure": 0.145,
-   "def_tr_win4": 0.092,
+   "def_tr_win4": 0.141,
    "def_tr_aly": 2.751,
    "def_tr_stuff": 0.203,
    "def_tr_power": 0.817,
