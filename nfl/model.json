@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09 20:40 ET",
+ "updated": "2026-12-10 23:37 ET",
  "season": 2026,
  "week": 14,
  "through_week": 13,
@@ -48,39 +48,6 @@
   ]
  },
  "games": [
-  {
-   "game_id": "2026_14_MIN_NE",
-   "week": 14,
-   "kickoff": "2026-12-10 20:15",
-   "away": "MIN",
-   "home": "NE",
-   "away_qb": "Kirk Cousins",
-   "home_qb": "Tommy DeVito",
-   "market_home_margin": -4.5,
-   "market_total": 39.5,
-   "model_base": 1.1,
-   "model_home_margin": 1.1,
-   "edge": 5.6,
-   "adjustments": [],
-   "matchup": {
-    "home_pass_vs_def": -0.069,
-    "home_rush_vs_def": -0.02,
-    "away_pass_vs_def": -0.035,
-    "away_rush_vs_def": -0.044,
-    "trench_pass_pts": -0.5,
-    "trench_run_pts": -0.1,
-    "home_qb_pressure_rate": 0.258,
-    "away_qb_pressure_rate": 0.138
-   },
-   "roof": "outdoors",
-   "div_game": false,
-   "rest": {
-    "away": 4,
-    "home": 4
-   },
-   "model_total": 43.3,
-   "total_edge": 3.8
-  },
   {
    "game_id": "2026_14_TB_BAL",
    "week": 14,
@@ -155,11 +122,11 @@
    "home": "CLE",
    "away_qb": "Andy Dalton",
    "home_qb": "Shedeur Sanders",
-   "market_home_margin": 3.5,
+   "market_home_margin": 3.0,
    "market_total": 35.5,
    "model_base": 3.5,
    "model_home_margin": 3.5,
-   "edge": -0.0,
+   "edge": 0.5,
    "adjustments": [],
    "matchup": {
     "home_pass_vs_def": -0.116,
@@ -189,7 +156,7 @@
    "away_qb": "Cam Ward",
    "home_qb": "Jared Goff",
    "market_home_margin": 9.5,
-   "market_total": 54.5,
+   "market_total": 53.5,
    "model_base": 9.4,
    "model_home_margin": 9.4,
    "edge": -0.1,
@@ -211,7 +178,7 @@
     "home": 7
    },
    "model_total": 52.1,
-   "total_edge": -2.4
+   "total_edge": -1.4
   },
   {
    "game_id": "2026_14_CHI_MIA",
@@ -287,11 +254,11 @@
    "home": "PHI",
    "away_qb": "Anthony Richardson",
    "home_qb": "Joe Milton III",
-   "market_home_margin": 2.5,
-   "market_total": 41.5,
+   "market_home_margin": 3.0,
+   "market_total": 42.5,
    "model_base": 3.4,
    "model_home_margin": 3.4,
-   "edge": 0.9,
+   "edge": 0.4,
    "adjustments": [],
    "matchup": {
     "home_pass_vs_def": -0.12,
@@ -310,7 +277,7 @@
     "home": 7
    },
    "model_total": 41.7,
-   "total_edge": 0.2
+   "total_edge": -0.8
   },
   {
    "game_id": "2026_14_HOU_WAS",
@@ -362,7 +329,7 @@
    "away_qb": "Patrick Mahomes",
    "home_qb": "Joe Burrow",
    "market_home_margin": -2.5,
-   "market_total": 46.5,
+   "market_total": 47.5,
    "model_base": -3.1,
    "model_home_margin": -3.1,
    "edge": -0.6,
@@ -384,7 +351,7 @@
     "home": 7
    },
    "model_total": 47.8,
-   "total_edge": 1.3
+   "total_edge": 0.3
   },
   {
    "game_id": "2026_14_LAC_LV",
@@ -427,11 +394,11 @@
    "home": "SEA",
    "away_qb": "J.J. McCarthy",
    "home_qb": "Sam Darnold",
-   "market_home_margin": 7.0,
-   "market_total": 40.5,
+   "market_home_margin": 8.5,
+   "market_total": 39.5,
    "model_base": 9.2,
    "model_home_margin": 9.2,
-   "edge": 2.2,
+   "edge": 0.7,
    "adjustments": [],
    "matchup": {
     "home_pass_vs_def": 0.072,
@@ -450,7 +417,7 @@
     "home": 6
    },
    "model_total": 43.2,
-   "total_edge": 2.7
+   "total_edge": 3.7
   },
   {
    "game_id": "2026_14_LA_SF",
@@ -494,7 +461,7 @@
    "away_qb": "Josh Allen",
    "home_qb": "Jordan Love",
    "market_home_margin": -2.5,
-   "market_total": 49.5,
+   "market_total": 50.5,
    "model_base": -0.2,
    "model_home_margin": -0.2,
    "edge": 2.3,
@@ -516,7 +483,7 @@
     "home": 7
    },
    "model_total": 44.6,
-   "total_edge": -4.9
+   "total_edge": -5.9
   },
   {
    "game_id": "2026_14_PIT_JAX",
