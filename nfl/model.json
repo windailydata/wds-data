@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 23:26 ET",
+ "updated": "2026-12-12 22:10 ET",
  "season": 2026,
  "week": 14,
  "through_week": 14,
@@ -123,7 +123,7 @@
    "away_qb": "Andy Dalton",
    "home_qb": "Shedeur Sanders",
    "market_home_margin": 3.0,
-   "market_total": 35.5,
+   "market_total": 36.5,
    "model_base": 3.4,
    "model_home_margin": 3.4,
    "edge": 0.4,
@@ -145,7 +145,7 @@
     "home": 7
    },
    "model_total": 40.1,
-   "total_edge": 4.6
+   "total_edge": 3.6
   },
   {
    "game_id": "2026_14_TEN_DET",
@@ -155,11 +155,11 @@
    "home": "DET",
    "away_qb": "Cam Ward",
    "home_qb": "Jared Goff",
-   "market_home_margin": 10.0,
+   "market_home_margin": 9.5,
    "market_total": 53.5,
    "model_base": 9.5,
    "model_home_margin": 9.5,
-   "edge": -0.5,
+   "edge": -0.0,
    "adjustments": [],
    "matchup": {
     "home_pass_vs_def": 0.307,
@@ -188,11 +188,11 @@
    "home": "MIA",
    "away_qb": "Caleb Williams",
    "home_qb": "Kyle McCord",
-   "market_home_margin": -15.5,
-   "market_total": 40.5,
+   "market_home_margin": -16.5,
+   "market_total": 39.5,
    "model_base": -8.6,
    "model_home_margin": -8.6,
-   "edge": 6.9,
+   "edge": 7.9,
    "adjustments": [],
    "matchup": {
     "home_pass_vs_def": -0.3,
@@ -211,7 +211,7 @@
     "home": 7
    },
    "model_total": 42.5,
-   "total_edge": 2.0
+   "total_edge": 3.0
   },
   {
    "game_id": "2026_14_DEN_NYJ",
@@ -494,7 +494,7 @@
    "away_qb": "Mason Rudolph",
    "home_qb": "Trevor Lawrence",
    "market_home_margin": 6.5,
-   "market_total": 38.5,
+   "market_total": 37.5,
    "model_base": 3.4,
    "model_home_margin": 3.4,
    "edge": -3.1,
@@ -516,7 +516,7 @@
     "home": 8
    },
    "model_total": 42.6,
-   "total_edge": 4.1
+   "total_edge": 5.1
   }
  ],
  "teams": [
@@ -896,12 +896,12 @@
    "power_trench": 0.178,
    "off_tr_pressure": 0.177,
    "off_tr_ol_sack": 0.054,
-   "off_tr_win4": 0.154,
+   "off_tr_win4": 0.151,
    "off_tr_aly": 2.83,
    "off_tr_stuff": 0.215,
    "off_tr_power": 0.642,
    "def_tr_pressure": 0.227,
-   "def_tr_win4": 0.215,
+   "def_tr_win4": 0.195,
    "def_tr_aly": 2.977,
    "def_tr_stuff": 0.175,
    "def_tr_power": 0.664,
@@ -1034,12 +1034,12 @@
    "power_trench": -0.08,
    "off_tr_pressure": 0.179,
    "off_tr_ol_sack": 0.099,
-   "off_tr_win4": 0.154,
+   "off_tr_win4": 0.157,
    "off_tr_aly": 2.691,
    "off_tr_stuff": 0.196,
    "off_tr_power": 0.848,
    "def_tr_pressure": 0.155,
-   "def_tr_win4": 0.125,
+   "def_tr_win4": 0.127,
    "def_tr_aly": 2.886,
    "def_tr_stuff": 0.22,
    "def_tr_power": 0.436,
