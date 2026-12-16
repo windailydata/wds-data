@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 00:10 ET",
+ "updated": "2026-12-16 15:24 ET",
  "season": 2026,
  "week": 15,
  "through_week": 14,
@@ -221,11 +221,11 @@
    "home": "HOU",
    "away_qb": "Trevor Lawrence",
    "home_qb": "C.J. Stroud",
-   "market_home_margin": 3.5,
+   "market_home_margin": 3.0,
    "market_total": 42.5,
    "model_base": -1.6,
    "model_home_margin": -1.6,
-   "edge": -5.1,
+   "edge": -4.6,
    "adjustments": [],
    "matchup": {
     "home_pass_vs_def": -0.024,
@@ -288,7 +288,7 @@
    "away_qb": "Jacoby Brissett",
    "home_qb": "Mason Rudolph",
    "market_home_margin": 2.5,
-   "market_total": 38.5,
+   "market_total": 39.5,
    "model_base": 2.7,
    "model_home_margin": 2.7,
    "edge": 0.2,
@@ -310,7 +310,7 @@
     "home": 6
    },
    "model_total": 43.2,
-   "total_edge": 4.7
+   "total_edge": 3.7
   },
   {
    "game_id": "2026_15_NO_TB",
@@ -353,11 +353,11 @@
    "home": "TEN",
    "away_qb": "Anthony Richardson",
    "home_qb": "Cam Ward",
-   "market_home_margin": 1.5,
+   "market_home_margin": -1.5,
    "market_total": 48.5,
    "model_base": 0.4,
    "model_home_margin": 0.4,
-   "edge": -1.1,
+   "edge": 1.9,
    "adjustments": [],
    "matchup": {
     "home_pass_vs_def": -0.008,
@@ -485,11 +485,11 @@
    "home": "LV",
    "away_qb": "Bo Nix",
    "home_qb": "Fernando Mendoza",
-   "market_home_margin": -6.5,
+   "market_home_margin": -7.0,
    "market_total": 45.5,
    "model_base": -7.6,
    "model_home_margin": -7.6,
-   "edge": -1.1,
+   "edge": -0.6,
    "adjustments": [],
    "matchup": {
     "home_pass_vs_def": -0.104,
@@ -519,7 +519,7 @@
    "away_qb": "Jared Goff",
    "home_qb": "Kirk Cousins",
    "market_home_margin": 4.5,
-   "market_total": 45.5,
+   "market_total": 44.5,
    "model_base": 0.9,
    "model_home_margin": 0.9,
    "edge": -3.6,
@@ -541,7 +541,7 @@
     "home": 10
    },
    "model_total": 43.7,
-   "total_edge": -1.8
+   "total_edge": -0.8
   },
   {
    "game_id": "2026_15_NE_KC",
@@ -552,7 +552,7 @@
    "away_qb": "Tommy DeVito",
    "home_qb": "Patrick Mahomes",
    "market_home_margin": 10.5,
-   "market_total": 38.5,
+   "market_total": 37.5,
    "model_base": 4.5,
    "model_home_margin": 4.5,
    "edge": -6.0,
@@ -574,7 +574,7 @@
     "home": 8
    },
    "model_total": 43.8,
-   "total_edge": 5.3
+   "total_edge": 6.3
   }
  ],
  "teams": [
@@ -862,12 +862,12 @@
    "power_trench": -0.036,
    "off_tr_pressure": 0.132,
    "off_tr_ol_sack": 0.032,
-   "off_tr_win4": 0.119,
+   "off_tr_win4": 0.101,
    "off_tr_aly": 2.605,
    "off_tr_stuff": 0.202,
    "off_tr_power": 0.768,
    "def_tr_pressure": 0.135,
-   "def_tr_win4": 0.106,
+   "def_tr_win4": 0.115,
    "def_tr_aly": 2.551,
    "def_tr_stuff": 0.216,
    "def_tr_power": 0.556,
@@ -1367,13 +1367,13 @@
    "power_epa": -0.809,
    "power_trench": 0.157,
    "off_tr_pressure": 0.152,
-   "off_tr_ol_sack": 0.066,
-   "off_tr_win4": 0.132,
+   "off_tr_ol_sack": 0.06,
+   "off_tr_win4": 0.137,
    "off_tr_aly": 2.628,
    "off_tr_stuff": 0.233,
    "off_tr_power": 0.75,
    "def_tr_pressure": 0.122,
-   "def_tr_win4": 0.127,
+   "def_tr_win4": 0.106,
    "def_tr_aly": 2.091,
    "def_tr_stuff": 0.242,
    "def_tr_power": 0.723,
