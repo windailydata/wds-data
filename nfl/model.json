@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 15:24 ET",
+ "updated": "2026-12-17 12:18 ET",
  "season": 2026,
  "week": 15,
  "through_week": 14,
@@ -90,7 +90,7 @@
    "away_qb": "Sam Darnold",
    "home_qb": "Joe Milton III",
    "market_home_margin": -11.5,
-   "market_total": 39.5,
+   "market_total": 38.5,
    "model_base": -11.9,
    "model_home_margin": -11.9,
    "edge": -0.4,
@@ -112,7 +112,7 @@
     "home": 6
    },
    "model_total": 40.4,
-   "total_edge": 0.9
+   "total_edge": 1.9
   },
   {
    "game_id": "2026_15_CHI_BUF",
@@ -419,11 +419,11 @@
    "home": "ARI",
    "away_qb": "Geno Smith",
    "home_qb": "Kedon Slovis",
-   "market_home_margin": -4.5,
+   "market_home_margin": -5.5,
    "market_total": 43.5,
    "model_base": 0.3,
    "model_home_margin": 0.3,
-   "edge": 4.8,
+   "edge": 5.8,
    "adjustments": [],
    "matchup": {
     "home_pass_vs_def": -0.044,
