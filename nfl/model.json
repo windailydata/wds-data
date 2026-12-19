@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 11:53 ET",
+ "updated": "2026-12-19 11:00 ET",
  "season": 2026,
  "week": 15,
  "through_week": 15,
@@ -57,7 +57,7 @@
    "away_qb": "Sam Darnold",
    "home_qb": "Joe Milton III",
    "market_home_margin": -11.5,
-   "market_total": 38.5,
+   "market_total": 39.5,
    "model_base": -12.0,
    "model_home_margin": -12.0,
    "edge": -0.5,
@@ -79,7 +79,7 @@
     "home": 6
    },
    "model_total": 40.5,
-   "total_edge": 2.0
+   "total_edge": 1.0
   },
   {
    "game_id": "2026_15_CHI_BUF",
@@ -155,11 +155,11 @@
    "home": "GB",
    "away_qb": "Kyle McCord",
    "home_qb": "Jordan Love",
-   "market_home_margin": 13.5,
+   "market_home_margin": 14.0,
    "market_total": 42.5,
    "model_base": 8.9,
    "model_home_margin": 8.9,
-   "edge": -4.6,
+   "edge": -5.1,
    "adjustments": [],
    "matchup": {
     "home_pass_vs_def": 0.17,
